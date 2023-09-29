@@ -24,9 +24,9 @@ General Customer
 
 # Competitive Landscape
 (service)                   	Mangoplate           Foodinko           Kakaomap            Fooriend
-reliability of reviews            △                        O                        X                        O
-own map                  	        △                        X                        O                        O
-writing/sharing reviews       △                        X                        △                        O
+reliability of reviews              △                   O                  X                   O
+own map                  	    △                   X                  O                   O
+writing/sharing reviews             △                   X                  △                   O
 
 # Funcitional Requirements
 # Use Cases
