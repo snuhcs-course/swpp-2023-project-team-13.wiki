@@ -100,6 +100,8 @@
 - 이 페이지는 my information page에서 change pwd 버튼을 누른 경우 접근됨
 
 # System Architecture
+![image (9)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/ed467363-3918-40f6-9aa8-3f052b749f4a)
+
 
 # Class Diagram
 ## Android
