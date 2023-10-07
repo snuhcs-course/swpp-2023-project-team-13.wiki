@@ -97,9 +97,14 @@
 ![swpp team 13-Page-2 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/bf972234-7fb1-44f6-950e-5b427726e5cd)
 
 ### Backend(Django with Drf)
-![swpp team 13-Page-3 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/7c09d188-c40a-47f0-b41e-37d3e35488d6)
+![swpp team 13-Page-3 drawio (1)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/6a6c4af9-4c7d-4467-ac3e-0b8ea81bc4b0)
+
 
 # Model 
 <img width="615" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/3e10c3df-1b36-4805-82cf-ff7367934e9a">
+
+# API spec
+<img width="1080" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/b9587eff-6982-4585-887d-9a03e124f33b">
+<img width="1087" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/18c70f1e-a801-4e33-be6b-1e0391482aa6">
 
 
