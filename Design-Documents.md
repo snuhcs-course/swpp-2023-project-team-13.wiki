@@ -94,4 +94,11 @@
 # Model 
 <img width="615" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/3e10c3df-1b36-4805-82cf-ff7367934e9a">
 
+# Class Diagram
+### Android
+![swpp team 13-Page-2 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/bf972234-7fb1-44f6-950e-5b427726e5cd)
+
+### Backend(Django with Drf)
+![swpp team 13-Page-3 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/7c09d188-c40a-47f0-b41e-37d3e35488d6)
+
 
