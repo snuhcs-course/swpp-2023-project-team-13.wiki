@@ -90,9 +90,7 @@
 - 각 정보에 해당하는 입력칸에 값을 넣으면 수정됨
 - 이 페이지는 my information page에서 change pwd 버튼을 누른 경우 접근됨
 
-
-# Model 
-<img width="615" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/3e10c3df-1b36-4805-82cf-ff7367934e9a">
+# System Architecture
 
 # Class Diagram
 ### Android
@@ -100,5 +98,8 @@
 
 ### Backend(Django with Drf)
 ![swpp team 13-Page-3 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/7c09d188-c40a-47f0-b41e-37d3e35488d6)
+
+# Model 
+<img width="615" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/3e10c3df-1b36-4805-82cf-ff7367934e9a">
 
 
