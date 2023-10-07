@@ -14,7 +14,7 @@
 
 
 - Log in (for the registered user only)
-- If the user inputs the valid ‘ID’, ‘PASSWORD’ and clicks on ‘LOGIN’ button, the user is redirected “Home” page.
+- If the user inputs the valid ‘id’, ‘password’ and clicks on ‘login’ button, the user is redirected “Home” page.
 
 ### 3. Home page(‘/home’)
 <img width="245" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/d655075c-46c8-46de-9f23-7accc31d06fb">
@@ -22,7 +22,8 @@
 - 검색바 누르면 식당이름/주소 검색가능->해당 식당/주소에 핀 생성, 맵 이동
 - 핀 누르면 식당 디테일 페이지로 이동
 - 이 페이지는 하단의 홈 탭을 누르면 접근됨
-3-2. Home pop-up page
+
+### 3-2. Home pop-up page
 <img width="234" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/4f9d575f-341f-4869-9655-9718cd8e76bb">
 
 - 우측하단의 사람이 그려진 (아직 이미지에서는 사람 모양 X) 원 버튼을 누르면 친구리스트가 표시
@@ -100,8 +101,6 @@
 - 이 페이지는 my information page에서 change pwd 버튼을 누른 경우 접근됨
 
 # System Architecture
-![image (9)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/ed467363-3918-40f6-9aa8-3f052b749f4a)
-
 
 # Class Diagram
 ## Android
