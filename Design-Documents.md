@@ -182,7 +182,7 @@ e. Security Testing
  - Ensure sensitive data is not exposed in API responses.
  
 ### Test coverage
-We are planning to configure github actions and pytest coverage to monitor the code coverages for frontend and backend development.
+We are planning to configure github actions and jacoco/pytest coverage to monitor the code coverages for frontent/backend development.
 
 
 
