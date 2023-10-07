@@ -29,11 +29,6 @@ General Customer
 |Own Map |△|X|O|O|
 |Writing/Sharing reviews|△|X|△|O|
 
-(service)                   	Mangoplate           Foodinko           Kakaomap            Fooriend
-reliability of reviews              △                   O                  X                   O
-own map                  	    △                   X                  O                   O
-writing/sharing reviews             △                   X                  △                   O
-
 # Funcitional Requirements
 ## Use Cases
 ### Sign up page
