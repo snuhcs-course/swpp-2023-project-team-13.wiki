@@ -23,6 +23,12 @@ General Customer
 - People who want to share restaurant reviews and photos with their peer group as a function of SNS
 
 # Competitive Landscape
+|service|Mangoplate|Foodinko|Kakaomap|Fooriend|
+|---|---|---|---|---|
+|Reliability of Reviews|△|O|X|O|
+|Own Map |△|X|O|O|
+|Writing/Sharing reviews|△|X|△|O|
+
 (service)                   	Mangoplate           Foodinko           Kakaomap            Fooriend
 reliability of reviews              △                   O                  X                   O
 own map                  	    △                   X                  O                   O
