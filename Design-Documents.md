@@ -1,3 +1,6 @@
+# Document Revision History
+8/10/2023, Rev. 1.0
+
 # View
 
 ### 1. Sign up page(‘/signup’)
