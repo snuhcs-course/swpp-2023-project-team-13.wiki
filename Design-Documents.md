@@ -99,10 +99,10 @@
 # System Architecture
 
 # Class Diagram
-### Android
+## Android
 ![swpp team 13-Page-2 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/bf972234-7fb1-44f6-950e-5b427726e5cd)
 
-### Backend(Django with Drf)
+## Backend(Django with Drf)
 ![swpp team 13-Page-3 drawio (1)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/6a6c4af9-4c7d-4467-ac3e-0b8ea81bc4b0)
 
 
