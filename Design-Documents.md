@@ -119,10 +119,10 @@
 # Testing Plan
 Testing
  
- Since we are adopting Test-Driven-Development(TDD) for this project, the objective of the testing is to ensure the functionality, usability, responsiveness, and reliability of our code.
+Since we are adopting Test-Driven-Development(TDD) for this project, the objective of the testing is to ensure the functionality, usability, responsiveness, and reliability of our code.
  
-1)Frontend
- The testing will cover user interface components, navigation, state management, user interactions, and integration with backend APIs.
+### Frontend
+The testing will cover user interface components, navigation, state management, user interactions, and integration with backend APIs.
  
 - Tools
 
@@ -153,7 +153,7 @@ e. Performance and Responsiveness Testing
  - Identify any bottlenecks affecting performance.
  
  
-2)Backend
+### Backend
  The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using Django and Django REST framework.
  
 - Tools
@@ -165,11 +165,11 @@ a. API Endpoint Testing
  - Test valid and invalid input parameters for each API including edge cases and boundary values.
  - Validate response status codes and JSON response structures.
  
-b.  Authentication and Authorization Testing
+b. Authentication and Authorization Testing
  - Test our token-based authentication mechanism.
  - Test unauthorized access attempts and ensure proper error responses.
  
-c.  Data Validation Testing
+c. Data Validation Testing
  - Validate input data formats.
  - Test handling of missing or invalid input data.
  
@@ -181,7 +181,7 @@ e. Security Testing
  - Test for common security vulnerabilities.
  - Ensure sensitive data is not exposed in API responses.
  
-3)Test coverage
+### Test coverage
 We are planning to configure github actions and pytest coverage to monitor the code coverages for frontend and backend development.
 
 
