@@ -1,6 +1,10 @@
 ### Document Revision History
 8/10/2023, Rev. 1.0
 
+# UI interface
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/f818324a-f9f5-40e8-806e-158ce7223d9b)
+
+
 # View
 
 ### 1. Sign up page(‘/signup’)
