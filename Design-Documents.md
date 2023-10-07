@@ -111,7 +111,8 @@
 
 
 # Model 
-<img width="615" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/3e10c3df-1b36-4805-82cf-ff7367934e9a">
+![swpp (4)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/57167049-632d-417f-a7c3-722d9b60d464)
+
 
 # API spec
 <img width="1080" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/b9587eff-6982-4585-887d-9a03e124f33b">
