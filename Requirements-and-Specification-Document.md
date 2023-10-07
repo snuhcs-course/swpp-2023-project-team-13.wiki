@@ -223,4 +223,5 @@ As a diner, I want to have a personal compilation of my restaurant reviews, so t
     - Then I should see a list of all the restaurants I have reviewed, enabling me to reminisce and plan future visits.
 
 # User Interface Requirements
-![image (7)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/936f372f-d899-488e-8b43-551bfa526e79)
+![Untitled-2023-10-07-2030](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/683c986b-4771-4095-bbab-1bd502171265)
+
