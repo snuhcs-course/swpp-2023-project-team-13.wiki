@@ -116,4 +116,73 @@
 <img width="1080" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/b9587eff-6982-4585-887d-9a03e124f33b">
 <img width="1087" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/18c70f1e-a801-4e33-be6b-1e0391482aa6">
 
+# Testing Plan
+Testing
+ 
+ Since we are adopting Test-Driven-Development(TDD) for this project, the objective of the testing is to ensure the functionality, usability, responsiveness, and reliability of our code.
+ 
+1)Frontend
+ The testing will cover user interface components, navigation, state management, user interactions, and integration with backend APIs.
+ 
+- Tools
+
+Jetpack Compose Test Framework, JUnit and Android Emulator / Samsung Galaxy S22, S23 Ultra devices will be used.
+ 
+- Test case
+ 
+a. UI Component Testing
+ - Verify the correct rendering and layout of UI components.
+ - Check the visibility and accessibility of interactive components.
+ - Validate the consistency of UI across different devices.
+ 
+b. Navigation Testing
+ - Test navigation between different screens and composables.
+ - Validate the behavior of back navigation.
+ - Ensure correctness of passing of data during navigation.
+ 
+c. State Management Testing
+ - Validate the UI's response to changes in state variables.
+ - Test restoration of state after configuration changes.
+ 
+d. Integration Testing
+ - Mock backend API responses and test UI components' behavior based on different responses.
+ - Validate the integration between frontend and backend, ensuring proper data binding and error handling.
+ 
+e. Performance and Responsiveness Testing
+ - Test the app's performance on different devices.
+ - Identify any bottlenecks affecting performance.
+ 
+ 
+2)Backend
+ The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using Django and Django REST framework.
+ 
+- Tools
+Django Testing Framework, Django Rest Framework Test Framework, Pytest and Postman will be used.
+ 
+- Test case
+ 
+a. API Endpoint Testing
+ - Test valid and invalid input parameters for each API including edge cases and boundary values.
+ - Validate response status codes and JSON response structures.
+ 
+b.  Authentication and Authorization Testing
+ - Test our token-based authentication mechanism.
+ - Test unauthorized access attempts and ensure proper error responses.
+ 
+c.  Data Validation Testing
+ - Validate input data formats.
+ - Test handling of missing or invalid input data.
+ 
+d. Error Handling and Logging
+ - Test error responses for various scenarios.
+ - Check if errors are logged correctly for debugging purposes.
+ 
+e. Security Testing
+ - Test for common security vulnerabilities.
+ - Ensure sensitive data is not exposed in API responses.
+ 
+3)Test coverage
+We are planning to configure github actions and pytest coverage to monitor the code coverages for frontend and backend development.
+
+
 
