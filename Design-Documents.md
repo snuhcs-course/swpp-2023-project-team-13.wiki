@@ -1,6 +1,10 @@
 ### Document Revision History
 8/10/2023, Rev. 1.0
 
+#System Architecture
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
+
+
 # View
 
 ### 1. Sign up page(‘/signup’)
@@ -105,12 +109,13 @@
 ## Android
 ![swpp team 13-Page-2 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/bf972234-7fb1-44f6-950e-5b427726e5cd)
 
-## Backend(Django with Drf)
-![swpp team 13-Page-3 drawio (1)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/6a6c4af9-4c7d-4467-ac3e-0b8ea81bc4b0)
+## Backend(Nestjs)
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/530da056-d5a3-4d4a-8499-f1779a2552f7)
 
 
 # Model 
 ![swpp (4)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/57167049-632d-417f-a7c3-722d9b60d464)
+
 
 
 # API spec
