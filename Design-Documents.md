@@ -158,10 +158,10 @@ e. Performance and Responsiveness Testing
  
  
 ### Backend
- The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using jest and supertest
+ The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using Nextjs
  
 - Tools
-Django Testing Framework, Django Rest Framework Test Framework, Pytest and Postman will be used.
+Jest, Supertest and Postman will be used.
  
 - Test case
  
