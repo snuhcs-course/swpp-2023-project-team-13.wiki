@@ -1,7 +1,7 @@
 ### Document Revision History
 8/10/2023, Rev. 1.0
 
-#System Architecture
+# System Architecture
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
 
 
