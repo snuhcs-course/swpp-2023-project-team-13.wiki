@@ -161,6 +161,7 @@ e. Performance and Responsiveness Testing
  The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using Nextjs
  
 - Tools
+
 Jest, Supertest and Postman will be used.
  
 - Test case
@@ -186,7 +187,7 @@ e. Security Testing
  - Ensure sensitive data is not exposed in API responses.
  
 ### Test coverage
-We are planning to configure github actions and jacoco/pytest coverage to monitor the code coverages for frontent/backend development.
+We are planning to configure github actions and jacoco/jest coverage to monitor the code coverages for frontent/backend development.
 
 ## Acceptance Testing
 As an user looking for a nearby restaurant, I want to see a reliable review, so the restaurant choice doesn't fail.
