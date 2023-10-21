@@ -1,9 +1,6 @@
 ### Document Revision History
 8/10/2023, Rev. 1.0
-
-# System Architecture
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
-
+21/10/2023 Rev. 1.1
 
 # View
 
@@ -104,6 +101,7 @@
 - 이 페이지는 my information page에서 change pwd 버튼을 누른 경우 접근됨
 
 # System Architecture
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
 
 # Class Diagram
 ## Android
