@@ -118,8 +118,7 @@
 
 
 # API spec
-<img width="1080" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/b9587eff-6982-4585-887d-9a03e124f33b">
-<img width="1087" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/18c70f1e-a801-4e33-be6b-1e0391482aa6">
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/810918b1-853d-4aea-968f-106817134d71)
 
 # Testing Plan
 Testing
@@ -159,7 +158,7 @@ e. Performance and Responsiveness Testing
  
  
 ### Backend
- The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using Django and Django REST framework.
+ The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using jest and supertest
  
 - Tools
 Django Testing Framework, Django Rest Framework Test Framework, Pytest and Postman will be used.
