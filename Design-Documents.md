@@ -118,7 +118,8 @@
 
 
 # API spec
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/810918b1-853d-4aea-968f-106817134d71)
+![api final](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/115ce786-e339-4758-9e03-2c82e8fd0a75)
+
 
 # Testing Plan
 Testing
