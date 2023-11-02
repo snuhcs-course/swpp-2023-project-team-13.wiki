@@ -1,13 +1,13 @@
 ### Document Revision History
-### Rev. 2023/10/08 ver 1.0
+#### Rev. 2023/10/08 ver 1.0
 - initial creation
 
-### Rev. 2023/10/21 ver 1.1
+#### Rev. 2023/10/21 ver 1.1
 - Update Architecture
 - Update API spec
 - Update Class Diagram(backend)
 
-### Rev. 2023/11/05 ver 1.2
+#### Rev. 2023/11/05 ver 1.2
 - Update API spec
 
 
