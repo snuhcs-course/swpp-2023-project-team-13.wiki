@@ -1,9 +1,11 @@
 # Project Name : 푸렌드(Fooriend)
 
 ### Document Revision History
+#### Rev. 2023/10/08 ver 1.0
+- initial creation
 
-- 8/10/2023, Rev. 1.0
-
+#### Rev. 2023/11/05 ver 1.2
+- Update API spec
 ## Table Of Contents.
 
 - Project Abstract
@@ -181,8 +183,7 @@ As a hungry person, I want to see a quick review or the restuarant reviews, so t
 - **Acceptance Criteria**
     - Given I am on a restaurant's page in the Fooriend,
     - When I look at the review section
-    - When I look at the review section,
-    Then I should see a summarized view indicating the overall sentiment about the restaurant
+    - Then I should see a summarized view indicating the overall sentiment about the restaurant
 
 As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
 
