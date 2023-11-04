@@ -5,7 +5,8 @@
 - initial creation
 
 #### Rev. 2023/11/05 ver 1.2
-- Update API spec
+- Update User Interface Requirements
+
 ## Table Of Contents.
 
 - Project Abstract
