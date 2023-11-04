@@ -1,6 +1,6 @@
 ### Document Revision History
 #### Rev. 2023/10/08 ver 1.0
-- initial creation
+- Initial creation
 
 #### Rev. 2023/10/21 ver 1.1
 - Update Architecture
