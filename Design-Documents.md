@@ -212,15 +212,14 @@ As a hungry person, I want to see a quick review or the restuarant reviews, so t
 - **Acceptance Criteria**
     - Given I am on a restaurant's page in the Fooriend,
     - When I look at the review section
-    - When I look at the review section,
-    Then I should see a summarized view indicating the overall sentiment about the restaurant
+    - Then I should see a summarized view indicating the overall sentiment about the restaurant
 
 As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
 
 - **Acceptance Criteria**
     - Given I am writing a review for a restaurant in Fooriend,
     - When I attach a photo of my receipt or other proof of my visit,
-    - Then my review should be posted with a verified badge indicating my authenticity
+    - Then my review should be posted with a verified badge indicating my authenticity.
 
 As a food enthusiast, I want to share my restaurant recommendations, so that my friends can benefit from my experiences.
 
