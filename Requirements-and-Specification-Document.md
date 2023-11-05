@@ -209,5 +209,5 @@ As a diner, I want to have a personal compilation of my restaurant reviews, so t
 
 # User Interface Requirements
 
-<img width="983" alt="UI" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/f042adb9-82a0-4859-8958-bc3b5a1637b4">
+<img width="979" alt="UI_" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/ee483961-cbf2-4340-98a8-3994d2bb502c">
 
