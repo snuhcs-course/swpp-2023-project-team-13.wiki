@@ -47,7 +47,7 @@ General Customer
 | Actor | Who wants to see a reliable restaurant review of an acquaintance |
 | Precondition | The user is not registered |
 | Trigger | The user clicks on “Sign up” button |
-| Scenario | 1. The user fills up ‘nickname’, ‘ID’, ‘password’, ‘password confirm’ fields and clicks on “Sign up” button<br> |
+| Scenario | 1. The user fills up ‘ID’, ‘password’, ‘password confirm’ fields and clicks on “Sign up” button<br> |
 | Exceptions | 1a. ID already exists<br>1a.1. show “account already exist” & deny create a new account<br>1b. Password and password confirm fields do not match <br>1b.1 show “password and password confirm do not match” & deny create a new account<br>2a. Phone number field is not written in the right format<br>2a.1. show “The mobile phone number form is not correct & deny create a new account<br>1c. & 2b. The user clicks on “next” or “Sign up” button without filling all the fields<br>1c.1 & 2b.1 show “Fill in the required items” & deny create a new account<br> |
 | Acceptance Test | When the user fills all the fields correctly and clicks on “Sign up” button, a toast message “sign up success” is displayed and the user is redirected to “Login page” |
 
@@ -69,10 +69,10 @@ General Customer
 | --- | --- |
 | Feature | Map search |
 | Actor | Who wants to move the area on the map or wants to search for restaurants |
-| Precondition | The restaurant is on (Naver) map |
+| Precondition | The restaurant is on (Google) map |
 | Trigger | The user clicks on the Home tab on the bottom or is on the Home page, and clicks on the search tab at the top |
 | Scenario | 1. The user clicks on the search bar at the top and enters a name or an address of a restaurant<br>2. A pin of the corresponding restaurant or address is created on the map and the map moves so that the pin is on the center of the map |
-| Extensions(error scenarios) | 1a. The user enters the name of the restaurant which is not on the map<br>1a.1 System shows a “enter valid restaurant name” message to the user.<br>1b. The name of the restaurant is English or ambiguous<br>1b.1 Follow the api of the Naver map |
+| Extensions(error scenarios) | 1a. The user enters the name of the restaurant which is not on the map<br>1a.1 System shows a “enter valid restaurant name” message to the user.<br>1b. The name of the restaurant is English or ambiguous<br>1b.1 Follow the api of the Google map |
 | Acceptance Test | The pin is created first on the map and then the map moves so that the pin is placed on the center of the map |
 
 
@@ -82,7 +82,7 @@ General Customer
 | Precondition | There is a fooriend on the user’s fooriend list. |
 | Trigger | The user clicks on “fooriend” icon on the bottom right. |
 | Scenario | 1. When the user clicks on “fooriend” icon, list of all fooriend is poped up.<br>2. On the list, the names of fooriends and a square checkbox are displayed next to each of them.<br>3. When the user checks each box, that fooriend’s reviews are overlaid/un-overlaid as a pin on the user’s map in the Home page.<br>4. The user can search the name of a fooriend by using the search box at the top of the list.<br>5. When the user clicks on the pin, the user is redirected to the “Restaurant detail page” of that restaurant. |
-| Extensions (error scenarios) | 2a. The user searched for the name which is not registered as fooriend.<br>2a.1. System shows a “please enter valid fooriend name” message to the user. |
+| Extensions (error scenarios) | 2a. The user searched for the name which isƒ not registered as fooriend.<br>2a.1. System shows a “please enter valid fooriend name” message to the user. |
 | Acceptance Test | When the user checks a box, that fooriend’s reviews are overlaid on the user’s map as a pin. |
 
 ### Search Page
