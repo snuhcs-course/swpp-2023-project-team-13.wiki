@@ -208,5 +208,6 @@ As a diner, I want to have a personal compilation of my restaurant reviews, so t
     - Then I should see a list of all the restaurants I have reviewed, enabling me to reminisce and plan future visits.
 
 # User Interface Requirements
-![Untitled-2023-10-07-2030](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/683c986b-4771-4095-bbab-1bd502171265)
+
+<img width="983" alt="UI" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/f042adb9-82a0-4859-8958-bc3b5a1637b4">
 
