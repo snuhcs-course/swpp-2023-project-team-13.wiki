@@ -194,35 +194,35 @@ e. Security Testing
 We are planning to configure github actions and jacoco/jest coverage to monitor the code coverages for frontent/backend development.
 
 ## Acceptance Testing
-As an user looking for a nearby restaurant, I want to see a reliable review, so the restaurant choice doesn't fail.
+1. As an user looking for a nearby restaurant, I want to see a reliable restaurant, so the restaurant choice doesn't fail.
 
 - **Acceptance Criteria**
     - Given I sign up the fooriend app,
     - When I logged into the app,
     - Then I should see pins representing my friends' reviewed restaurants.
 
-As a hungry person, I want to see a quick review or the restuarant reviews, so that I can check the information of the resturant quickly.
+2. As a meticulous person, I want to check people's reviews when clicking on a restaurant in the app, so that I can ensure the quality.
 
 - **Acceptance Criteria**
     - Given I am on a restaurant's page in the Fooriend,
     - When I look at the review section
     - Then I should see a summarized view indicating the overall sentiment about the restaurant
 
-As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
+3. As a food enthusiast, I want to share my restaurant recommendations, so that my friends can benefit from my experiences.
+
+- **Acceptance Criteria**
+    - Given I am on my 'My Reviewed Restaurants' map in Fooriend,
+    - When other users follow me and become my friends.
+    - Then my friends can visit my app to see my recommendations.
+
+4. As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
 
 - **Acceptance Criteria**
     - Given I am writing a review for a restaurant in Fooriend,
     - When I attach a photo of my receipt or other proof of my visit,
     - Then my review should be posted with a verified badge indicating my authenticity.
 
-As a food enthusiast, I want to share my restaurant recommendations, so that my friends can benefit from my experiences.
-
-- **Acceptance Criteria**
-    - Given I am on my 'My Reviewed Restaurants' map in Fooriend,
-    - When I send a link or invite friends directly.
-    - Then my friends can visit my app to see my recommendations.
-
-As a diner, I want to have a personal compilation of my restaurant reviews, so that I can easily recall and revisit my favorite dining moments.
+5. As a diner, I want to have a personal compilation of my restaurant reviews, so that I can easily recall and revisit my favorite dining moments.
 
 - **Acceptance Criteria**
     - Given I am on Fooriend and have previously written multiple reviews,
