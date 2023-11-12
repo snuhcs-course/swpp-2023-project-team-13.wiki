@@ -201,7 +201,7 @@ We are planning to configure github actions and jacoco/jest coverage to monitor 
     - When I logged into the app,
     - Then I should see pins representing my friends' reviewed restaurants.
 
-2. As a meticulous person, I want to check people's reviews when clicking on a restaurant in the app, so that I can ensure the quality.
+2. As a meticulous person, I want to check overall assessment from individuals about restaurant, so that I can ensure the quality.
 
 - **Acceptance Criteria**
     - Given I am on a restaurant's page in the Fooriend,
@@ -212,7 +212,7 @@ We are planning to configure github actions and jacoco/jest coverage to monitor 
 
 - **Acceptance Criteria**
     - Given that I have visited a restaurant, I decided to leave a post about my opinions in Fooriend,
-    - When other users follow me and become my friends,
+    - When other users 'follow' me and become my friends,
     - Then my friends can check my opinions to see my recommendations.
 
 4. As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
