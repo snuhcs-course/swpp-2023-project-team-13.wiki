@@ -205,15 +205,15 @@ We are planning to configure github actions and jacoco/jest coverage to monitor 
 
 - **Acceptance Criteria**
     - Given I am on a restaurant's page in the Fooriend,
-    - When I look at the review section
-    - Then I should see a summarized view indicating the overall sentiment about the restaurant
+    - When I look at the review section,
+    - Then I should see a summarized view indicating the overall sentiment about the restaurant.
 
-3. As a food enthusiast, I want to share my restaurant recommendations, so that my friends can benefit from my experiences.
+3. As a food enthusiast, I want to share my opinions about restaurant, so that my friends can benefit from my experiences.
 
 - **Acceptance Criteria**
-    - Given I am on my 'My Reviewed Restaurants' map in Fooriend,
-    - When other users follow me and become my friends.
-    - Then my friends can visit my app to see my recommendations.
+    - Given that I have visited a restaurant, I decided to leave a post about my opinions in Fooriend,
+    - When other users follow me and become my friends,
+    - Then my friends can check my opinions to see my recommendations.
 
 4. As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
 
