@@ -7,6 +7,9 @@
 #### Rev. 2023/11/05 ver 1.2
 - Update User Interface Requirements
 
+#### Rev. 2023/11/18 ver 1.3
+- Delete the user stories because they are duplicated (The actual document is in the design document)
+
 ## Table Of Contents.
 
 - Project Abstract
@@ -169,43 +172,6 @@ General Customer
 | Scenario | 1. The page displays the information of the user (name)<br>2. When the user clicks on "Change Password" button, the user can change his/her password. |
 | Extensions (error scenarios) | 1a. The login token has expired<br>1a.1 Redirect the user to the login page<br>3a. The password does not match with the validation criteria<br>3a.1 Inform user about the validation criteria, and block from changing password until he/she satisfies the criteria |
 | Acceptance Test | 1. When the user updates the password, the user should log in with the changed password, and should not log in with the previous one. |
-
-# User Stories
-
-As an user looking for a nearby restaurant, I want to see a reliable review, so the restaurant choice doesn't fail.
-
-- **Acceptance Criteria**
-    - Given I sign up the fooriend app,
-    - When I logged into the app,
-    - Then I should see pins representing my friends' reviewed restaurants.
-
-As a hungry person, I want to see a quick review or the restuarant reviews, so that I can check the information of the resturant quickly.
-
-- **Acceptance Criteria**
-    - Given I am on a restaurant's page in the Fooriend,
-    - When I look at the review section
-    - Then I should see a summarized view indicating the overall sentiment about the restaurant
-
-As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
-
-- **Acceptance Criteria**
-    - Given I am writing a review for a restaurant in Fooriend,
-    - When I attach a photo of my receipt or other proof of my visit,
-    - Then my review should be posted with a verified badge indicating my authenticity
-
-As a food enthusiast, I want to share my restaurant recommendations, so that my friends can benefit from my experiences.
-
-- **Acceptance Criteria**
-    - Given I am on my 'My Reviewed Restaurants' map in Fooriend,
-    - When I send a link or invite friends directly.
-    - Then my friends can visit my app to see my recommendations.
-
-As a diner, I want to have a personal compilation of my restaurant reviews, so that I can easily recall and revisit my favorite dining moments.
-
-- **Acceptance Criteria**
-    - Given I am on Fooriend and have previously written multiple reviews,
-    - When I go to My Tab,
-    - Then I should see a list of all the restaurants I have reviewed, enabling me to reminisce and plan future visits.
 
 # User Interface Requirements
 
