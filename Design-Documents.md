@@ -11,6 +11,8 @@
 - Update API spec
 - Update View
 
+#### Rev. 2023/11/12 ver 1.3
+- Update User Stories & Acceptance Testing
 
 # System Architecture
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
