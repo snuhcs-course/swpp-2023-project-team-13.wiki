@@ -14,6 +14,9 @@
 #### Rev. 2023/11/12 ver 1.3
 - Update User Stories & Acceptance Testing
 
+#### Rev. 2023/11/19 ver 1.4
+- Update View
+
 # System Architecture
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
 
@@ -34,18 +37,10 @@
 ### 3. Home page(‘/home’)
 <img width="232" alt="Screenshot 2023-11-05 at 5 32 45 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/3abd4d73-a547-4c2f-a3f5-2c568106bb03">
 
-- 검색바 누르면 식당이름/주소 검색가능->해당 식당/주소에 핀 생성, 맵 이동
-- 핀 누르면 식당 디테일 페이지로 이동
+- 핀 누르면 팝업되는 식당 이름 클릭시 식당 디테일 페이지로 이동
+- 식당이 아닌 장소 클릭시 "리뷰를 작성할 수 없는 장소입니다." 토스트 출력
+- 리뷰가 하나라도 있는 식당일 경우 핀 표시
 - 이 페이지는 하단의 홈 탭을 누르면 접근됨
-
-### 3-2. Home pop-up page
-![Untitled-2023-10-07-2030](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/4f9d575f-341f-4869-9655-9718cd8e76bb)
-
-- 우측하단의 사람이 그려진 (아직 이미지에서는 사람 모양 X) 원 버튼을 누르면 친구리스트가 표시
-- 친구 아이디 좌측에 있는 체크리스트를 체크하면 home page 위의 해당 친구들의 리뷰들이 overriding
-- 기본적으로 친구들 아이디를 알파벳 순서로 띠운다.
-- 옵션 1: 카카오톡처럼 우측에 빠르게 넘어갈 수 있는 툴팁을 만든다.
-- 옵션 2: 어디까지 스크롤을 했는지 저장이 된다. (예를 들어 h까지 봤다면 다시 팝업창을 열었을 때 a부터 뜨는 것이 아닌 h부터 뜬다.)
 
 ### 4. Search page
 <img width="227" alt="Screenshot 2023-11-05 at 5 33 25 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/2a12f9db-6a9c-4956-9c0d-2c1cbea356f4">
@@ -97,16 +92,8 @@
 <img width="213" alt="Screenshot 2023-11-05 at 5 36 30 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/68e76276-43f0-4197-b9ff-8c45b5c7c409">
 
 - 나의 정보 아이디, 닉네임, 비밀번호 보기
-- ’change pwd’ 버튼 누르면 pw 수정 페이지로 이동됨
+- ’logout’ 버튼 누르면 로그아웃되고 로그인 페이지로 이동
 - 이 페이지는 my 탭에 있는 설정 아이콘을 누른 경우 접근됨
-
-
-### 10. Edit my password page
-<img width="215" alt="Screenshot 2023-11-05 at 5 36 49 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/7609c52e-2c8b-48c7-9a22-c556a87ef952">
-
-- 나의 pw 수정
-- 각 정보에 해당하는 입력칸에 값을 넣으면 수정됨
-- 이 페이지는 my information page에서 change pwd 버튼을 누른 경우 접근됨
 
 
 # Class Diagram
