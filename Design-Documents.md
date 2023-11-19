@@ -89,9 +89,10 @@
 - 이 페이지는 search 탭에서 친구 프로필을 누르거나 식당 디테일 페이지에서 리뷰작성자 프로필을 누른 경우 접근됨
 
 ### 9. My information page(‘/@:username/info’)
-<img width="213" alt="Screenshot 2023-11-05 at 5 36 30 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/68e76276-43f0-4197-b9ff-8c45b5c7c409">
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/5c2750df-9797-4d3f-af4f-5d8b40fae398)
 
-- 나의 정보 아이디, 닉네임, 비밀번호 보기
+
+- 나의 정보 아이디, 닉네임 보기
 - ’logout’ 버튼 누르면 로그아웃되고 로그인 페이지로 이동
 - 이 페이지는 my 탭에 있는 설정 아이콘을 누른 경우 접근됨
 
