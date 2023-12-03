@@ -18,7 +18,6 @@
 - Update View
 
 #### Rev. 2023/12/03 ver 1.5
-- Update Design pattern
 - Update Frontend testing
 - Update typos and details
 
@@ -75,7 +74,7 @@
 - 이 페이지는 하단의 my 탭을 누르면 접근됨
 - 우측 상단에 환경설정 버튼을 누르면 자신의 정보를 보거나 로그아웃할 수 있는 My information page로 이동
 
-### 7. Write review page
+### 7. Posting review page
 <img width="164" alt="Screenshot 2023-11-05 at 5 35 11 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/3f904d35-e6b6-4788-9f34-b34c40d97743">
 
 - 리뷰 남기기
@@ -97,7 +96,6 @@
 
 ### 9. My information page(‘/@:username/info’)
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/5c2750df-9797-4d3f-af4f-5d8b40fae398)
-
 
 - 나의 정보 아이디, 닉네임 보기
 - ’logout’ 버튼 누르면 로그아웃되고 로그인 페이지로 이동
