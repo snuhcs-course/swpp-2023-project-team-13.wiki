@@ -16,10 +16,12 @@
 
 #### Rev. 2023/11/19 ver 1.4
 - Update View
-- Update Frontend testing
 
 #### Rev. 2023/12/03 ver 1.5
 - Update Design pattern
+- Update Frontend testing
+- Update typos and details
+
 
 # System Architecture
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
@@ -30,7 +32,7 @@
 <img width="130" alt="Screenshot 2023-11-05 at 5 31 24 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/90d1e102-5ba1-4abd-9757-696515c62df1">
 
 - Sign up
-- If the user inputs “nickname”, “id”, “password”, ”password confirm” and clicks on “sign up” button, the user is registered and redirected to “Login page”.
+- If the user inputs “nae”, “id”, “password”, ”password confirm” and clicks on “sign up” button, the user is registered and redirected to “Login page”.
 
 ### 2. Login page(‘/login’)
 <img width="125" alt="Screenshot 2023-11-05 at 5 31 51 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/e44be3c9-f09b-462a-8bda-5dcbc6aa5f29">
@@ -53,14 +55,14 @@
 - 리뷰 사진을 클릭하면 해당 리뷰 페이지로 이동
 - fooriend의 아이디를 상단 바에 입력하여 검색
 - 입력한 word를 substring으로 가지는 아이디 리스트들을 화면에 표시
-- 해당 아이디를 클릭하면 Fooriend page로 이동
+- 해당 아이디를 클릭하면 Fooriend의 mypage로 이동
 
 ### 5. Restaurant detail page
 <img width="231" alt="Screenshot 2023-11-05 at 5 33 48 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/9cb85c49-8477-4216-b2d7-c64d7e5cca2e">
 
 - 식당 정보와 식당에 관한 긍/부정 리뷰 보기+리뷰남기기
-- 긍정/부정 탭 누르면 해당 리뷰들 보임
-- 리뷰 남기기 누르면 리뷰 작성 페이지로 이동
+- "좋아요"/"싫어요" 탭 누르면 긍/부정에 해당하는 리뷰들만 보임
+- "리뷰 작성하러 가기" 누르면 리뷰 작성 페이지로 이동
 - 이 페이지는 홈 탭에서 특정 레스토랑 핀을 누르거나 리뷰 페이지에서 식당이름 버튼을 누른 경우 접근됨
 
 ### 6. My page
@@ -69,20 +71,21 @@
 - 나의 리뷰 모음 보기
 - 나의 정보 보기(리뷰수, 팔로워/잉 수)
 - 리뷰 사진 누르면 해당 리뷰 페이지로 이동
+- 해당 리뷰 페이지에서 우측 상단의 휴지통 아이콘 클릭시 리뷰 삭제 가능
 - 이 페이지는 하단의 my 탭을 누르면 접근됨
-- 우측 상단에 환경설정 버튼을 누르면 자신의 정보를 보거나 변경할 수 있는 My information page로 이동
+- 우측 상단에 환경설정 버튼을 누르면 자신의 정보를 보거나 로그아웃할 수 있는 My information page로 이동
 
 ### 7. Write review page
 <img width="164" alt="Screenshot 2023-11-05 at 5 35 11 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/3f904d35-e6b6-4788-9f34-b34c40d97743">
 
 - 리뷰 남기기
 - 텍스트박스 누르면 리뷰 텍스트 작성
-- 사진+버튼 누르면 리뷰 사진 업로드
-- 영수증사진+버튼 누르면 영수증 사진 업로드
-- 리뷰등록 버튼 누르면 리뷰 등록됨->이전 페이지로 이동
-- 이 페이지는 식당 디테일 페이지에서 리뷰 남기기 버튼을 누르면 접근됨 
+- "사진등록"의 +버튼 누르면 리뷰 사진 업로드
+- "영수증을 등록하여 리뷰 인증"의 +버튼 누르면 영수증 사진 업로드
+- "리뷰 등록" 버튼 누르면 리뷰 등록됨 -> 이전 페이지로 이동
+- 이 페이지는 식당 디테일 페이지에서 "리뷰 작성하러 가기" 버튼을 누르면 접근됨 
 
-### 8. Fooriend page
+### 8. fooriend page
 <img width="214" alt="Screenshot 2023-11-05 at 5 36 05 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/b4daa8f9-6e53-4355-a65e-17a600777488">
 
 - 친구 정보(리뷰수, 팔로워/잉 수) 보기
@@ -128,7 +131,7 @@ The testing will cover user interface components, navigation, state management, 
  
 - Tools
 
-Jetpack Compose Test Framework, JUnit and Android Emulator / Samsung Galaxy S22, S23 Ultra devices will be used.
+Jetpack Compose UI Testing tool, JUnit and Android Emulator / Samsung Galaxy S22, S23 Ultra devices will be used.
  
 - Test case
  
