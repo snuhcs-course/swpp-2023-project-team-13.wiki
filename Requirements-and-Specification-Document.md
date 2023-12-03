@@ -12,6 +12,8 @@
 
 #### Rev. 2023/12/03 ver 1.4
 - Update use cases(UX changes are reflected)
+- Update page naming
+- Update feature change
 
 
 ## Table Of Contents.
@@ -135,7 +137,7 @@ General Customer
 | Extensions (error scenarios) | None |
 | Acceptance Test | The user should see photos, texts, sentiment-analyzed mark of the review and verifying mark if the review is verified. |
 
-### posting review page
+### Posting review page
 
 | Goal | Write a review |
 | --- | --- |
@@ -173,9 +175,9 @@ General Customer
 | Actor | Who wants to see information about oneself. |
 | Precondition | The user is logged in. |
 | Trigger | The user clicks on setting icon on "My page". |
-| Scenario | 1. The page displays the information of the user (name)<br>2. When the user clicks on "Change Password" button, the user can change his/her password. |
-| Extensions (error scenarios) | 1a. The login token has expired<br>1a.1 Redirect the user to the login page<br>3a. The password does not match with the validation criteria<br>3a.1 Inform user about the validation criteria, and block from changing password until he/she satisfies the criteria |
-| Acceptance Test | 1. When the user updates the password, the user should log in with the changed password, and should not log in with the previous one. |
+| Scenario | 1. The page displays the information of the user (name)<br>2. When the user clicks on "Log out" button, the user is logged out and redirected to login page |
+| Extensions (error scenarios) | 1a. The login token has expired<br>1a.1 Redirect the user to the login page|
+| Acceptance Test | 1. When the user clicks the logout button, the user should log out with login token expired and redirected to login page. |
 
 # User Interface Requirements
 
