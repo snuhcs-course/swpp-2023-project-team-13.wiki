@@ -16,6 +16,10 @@
 
 #### Rev. 2023/11/19 ver 1.4
 - Update View
+- Update Frontend testing
+
+#### Rev. 2023/12/03 ver 1.5
+- Update Design pattern
 
 # System Architecture
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
