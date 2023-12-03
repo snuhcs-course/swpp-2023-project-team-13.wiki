@@ -82,17 +82,17 @@ General Customer
 | Trigger | The user clicks on the Home tab on the bottom or is on the Home page and clicks the current location button at the top right |
 | Scenario | 1. The user moves around and zoom into certain area near the user<br>2. Restaurants with a "fooriend" marker is viewed. Only restaurants with reviews from fooriend have "fooriend" markers. |
 | Extensions(error scenarios) | 1a. The user clicks the marker of the place which is not classified as a restaurant by Google Place<br>1a.1 System shows a “음식점에 대한 정보만 볼 수 있습니다.” message to the user.<br>1b. The name of the restaurant is English or ambiguous<br>1b.1 Follow the api of the Google map |
-| Acceptance Test | The pin is created first on the map and then the map moves so that the pin is placed on the center of the map |
+| Acceptance Test | The marker is created first on the map and then the map moves so that the marker is placed on the center of the map |
 
 
 | Goal | Move to restaurant detail page |
 | --- | --- |
 | Actor | Who wants to know the detail of the certain restaurant |
-| Precondition | There is a fooriend on the user’s fooriend list. |
-| Trigger | The user clicks on “fooriend” icon on the bottom center. |
-| Scenario | 1. When the user clicks on “fooriend” icon, list of all fooriend is poped up.<br>2. On the list, the names of fooriends and a square checkbox are displayed next to each of them.<br>3. When the user checks each box, that fooriend’s reviews are overlaid/un-overlaid as a pin on the user’s map in the Home page.<br>4. The user can search the name of a fooriend by using the search box at the top of the list.<br>5. When the user clicks on the pin, the user is redirected to the “Restaurant detail page” of that restaurant. |
-| Extensions (error scenarios) | 2a. The user searched for the name which isƒ not registered as fooriend.<br>2a.1. System shows a “please enter valid fooriend name” message to the user. |
-| Acceptance Test | When the user checks a box, that fooriend’s reviews are overlaid on the user’s map as a pin. |
+| Precondition | In the home page |
+| Trigger | The user clicks on the restaurant name toggled above the marker. |
+| Scenario | 1. When the user clicks the restaurant name above the fooreind marker, redirected to restaurant detail page.<br>2. If the restaurant is not the place where "fooriend" had left reviews, restaurant name will be above the simple marker <br> |
+| Extensions (error scenarios) | 1a. The user clicks the place where is not classified as a restaurant according to the Google Place, nothing will be displayed<br>|
+| Acceptance Test | When the user clicks the restaurant name above the marker, redirected to restaurant detail page. |
 
 ### Social Page
 
