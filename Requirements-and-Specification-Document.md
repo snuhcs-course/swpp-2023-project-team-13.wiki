@@ -72,13 +72,13 @@ General Customer
 
 ### Home page
 
-| Goal | check out the restaurants reviewed by your friends on the map |
+| Goal | check out the restaurants reviewed by "fooriends(The people the user is following)" on the map |
 | --- | --- |
 | Feature | Map search |
 | Actor | Who wants to move the area on the map and looks for restaurants |
 | Precondition | The restaurant is on (Google) map and current location permission is accepted |
 | Trigger | The user clicks on the Home tab on the bottom or is on the Home page and clicks the current location button at the top right |
-| Scenario | 1. The user moves around and zoom into certain area near the user<br>2. A pin of the corresponding restaurant or address is created on the map and the map moves so that the pin is on the center of the map |
+| Scenario | 1. The user moves around and zoom into certain area near the user<br>2. Restaurants with a "fooriend" marker is viewed. Only restaurants with reviews from fooriend have "fooriend" markers. |
 | Extensions(error scenarios) | 1a. The user clicks the marker of the place which is not classified as a restaurant by Google Place<br>1a.1 System shows a “음식점에 대한 정보만 볼 수 있습니다.” message to the user.<br>1b. The name of the restaurant is English or ambiguous<br>1b.1 Follow the api of the Google map |
 | Acceptance Test | The pin is created first on the map and then the map moves so that the pin is placed on the center of the map |
 
@@ -92,14 +92,14 @@ General Customer
 | Extensions (error scenarios) | 2a. The user searched for the name which isƒ not registered as fooriend.<br>2a.1. System shows a “please enter valid fooriend name” message to the user. |
 | Acceptance Test | When the user checks a box, that fooriend’s reviews are overlaid on the user’s map as a pin. |
 
-### Search Page
+### Social Page
 
 | Goal | See random reviews made by all users |
 | --- | --- |
 | Actor | Who wants to see a review. |
-| Precondition | There is a review. |
-| Trigger | The user clicks on “Search” tab on the bottom. |
-| Scenario | 1. The representative photos of the reviews made by users are arranged randomly in the form of a checkerboard pattern.<br>2. When the user clicks a photo, the user is redirected to “Review page” of that review. |
+| Precondition | Reviews in the social page. |
+| Trigger | The user clicks on “Social” tab on the bottom. |
+| Scenario | 1. The representative photos of the reviews made by users are arranged randomly in the form of a checkerboard pattern.<br>2. When the user clicks a photo, the user is redirected to “Review detail page” of that review. |
 | Extensions (error scenarios) | None |
 | Acceptance Test | When the user clicks “Search” tab, he/she can see photos of randomized reviews made by users. |
 
@@ -107,7 +107,7 @@ General Customer
 | Goal | Search users |
 | --- | --- |
 | Actor | Who wants to see other’s profile. |
-| Precondition | - |
+| Precondition | In the social page |
 | Trigger | The user clicks on search bar at the top. |
 | Scenario | 1. The user clicks on the search bar at the top and enters a name of a user.<br>2. When the user successfully finds the user and clicks his/her name, the user is redirected to “Fooriend page”. |
 | Extensions (error scenarios) | 1a. The user enters the name of the user which is not registered.<br>1a.1. System shows a “please enter valid user name” message to the user. |
@@ -120,22 +120,22 @@ General Customer
 | Actor | Who wants to see detailed information about a restaurant. |
 | Precondition | The restaurant and its information is on the map. |
 | Trigger | The user clicks the name of the restaurant on the “Review page” or clicks on a pin of a particular restaurant on the map. |
-| Scenario | 1. The page displays the information of a restaurant such as operating hours, address, menus, photos, and reviews.<br>2. Photos are displayed at the top of the center and other information is displayed in the middle.<br>3. Reviews are divided into positive and negative reviews about the restaurant, and by default, positive reviews are displayed on the screen.<br>4. The total number of reviews of each type is also displayed on the tab.<br>5. When the user clicks either a positive or a negative review tab, that type of reviews are displayed as a list.<br>6. When the user clicks the “리뷰 남기기" button, the user is redirected to “Write review page”.<br>7. When the user clicks on a profile of another user who wrote a review, the user is redirected to “Fooriend page”. |
+| Scenario | 1. The page displays the reviews of a restaurant containing photos.<br>2. Reviews are divided into positive and negative reviews about the restaurant, and by default, entire reviews are displayed on the screen.<br>3. The total number of reviews of each type is also displayed on the tab.<br>4. When the user clicks either a positive or a negative review tab, that type of reviews are displayed as a list.<br>6. When the user clicks the “리뷰 작성하러 가기" button, the user is redirected to “posting review page”.<br>7. When the user clicks on a profile of another user who wrote a review, the user is redirected to “Fooriend page”. |
 | Extensions (error scenarios) | None |
 | Acceptance Test | The user should see detailed information about the restaurant and see reviews which are divided into positive/negative reviews. |
 
-### Review page
+### Review detail page
 
 | Goal | See detailed review |
 | --- | --- |
 | Actor | Who wants to see a review. |
 | Precondition | There is a review. |
-| Trigger | The user clicks the photo of a particular review on “Search page” or on “My page” or “Fooriend page”. |
-| Scenario | 1. Photos of the review are displayed in the center.<br>2. Texts of the review are displayed at the bottom.<br>3. When the user clicks the name of the restaurant, the user is redirected to the “Restaurant detail page”.<br>4. When the user clicks the left arrow button on the top-left, the user is redirected to the previous page. |
+| Trigger | The user clicks the photo of a particular review on “Social page” or on “My page” or “Fooriend page”. |
+| Scenario | 1. Photos of the review are displayed in the center.<br>2. Texts of the review are displayed at the bottom, with sentiment-analyzed mark and verifying mark if the review is verified.<br>3. When the user clicks the name of the restaurant, the user is redirected to the “Restaurant detail page”.<br>4. When the user clicks the left arrow button on the top-left, the user is redirected to the previous page. |
 | Extensions (error scenarios) | None |
-| Acceptance Test | The user should see photos and texts of the review. |
+| Acceptance Test | The user should see photos, texts, sentiment-analyzed mark of the review and verifying mark if the review is verified. |
 
-### Write review page
+### posting review page
 
 | Goal | Write a review |
 | --- | --- |
