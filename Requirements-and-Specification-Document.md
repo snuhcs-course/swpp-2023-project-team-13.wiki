@@ -183,3 +183,38 @@ General Customer
 
 <img width="979" alt="UI_" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/ee483961-cbf2-4340-98a8-3994d2bb502c">
 
+## User Acceptance Testing
+1. As an user looking for a nearby restaurant, I want to see a reliable restaurant, so the restaurant choice doesn't fail.
+
+- **Acceptance Criteria**
+    - Given I sign up the fooriend app,
+    - When I logged into the app,
+    - Then I should see pins representing my friends' reviewed restaurants.
+
+2. As a meticulous person, I want to check overall assessment from individuals about restaurant, so that I can ensure the quality.
+
+- **Acceptance Criteria**
+    - Given I am on a restaurant's page in the Fooriend,
+    - When I look at the review section,
+    - Then I should see a summarized view indicating the overall sentiment about the restaurant.
+
+3. As a food enthusiast, I want to share my opinions about restaurant, so that my friends can benefit from my experiences.
+
+- **Acceptance Criteria**
+    - Given that I have visited a restaurant, I decided to leave a post about my opinions in Fooriend,
+    - When other users 'follow' me and become my friends,
+    - Then my friends can check my opinions to see my recommendations.
+
+4. As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
+
+- **Acceptance Criteria**
+    - Given I am writing a review for a restaurant in Fooriend,
+    - When I attach a photo of my receipt or other proof of my visit,
+    - Then my review should be posted with a verified badge indicating my authenticity.
+
+5. As a diner, I want to have a personal compilation of my restaurant reviews, so that I can easily recall and revisit my favorite dining moments.
+
+- **Acceptance Criteria**
+    - Given I am on Fooriend and have previously written multiple reviews,
+    - When I go to My Tab,
+    - Then I should see a list of all the restaurants I have reviewed, enabling me to reminisce and plan future visits.
