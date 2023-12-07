@@ -31,7 +31,7 @@
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2bef42bc-6578-477f-8e25-fd4acd355624" width="200" height="400"/>
 
 - Sign up
-- If the user inputs “nae”, “id”, “password”, ”password confirm” and clicks on “sign up” button, the user is registered and redirected to “Login page”.
+- If the user inputs “name”, “id”, “password”, ”password confirm” and clicks on “sign up” button, the user is registered and redirected to “Login page”.
 
 ### 2. Login screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/07f723dc-59b2-47b1-a883-fc08bccc2743" width="200" height="400"/>
@@ -64,7 +64,10 @@
 ### 5. Review detail screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/f2b0f7c4-c676-401d-a5d8-6fbfeca3cf41" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/ecdf1698-3035-4e9b-b31d-a8dc3a05575e" width="200" height="400"/>
-
+- You can view reviews with photos and text
+- If you wrote a review, you can delete it by clicking the trash can icon in the upper right corner
+- You can go to the author's fooriend screen by clicking the author's profile icon
+- You can go to the restaurant detail screen by clicking the restaurant name 
 
 ### 6. Restaurant detail screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/0d4bcf6b-5471-4926-972a-494948fcd5a3" width="200" height="400"/>
@@ -77,7 +80,7 @@
 - Clicking on "리뷰 작성하러 가기" will take you to the 'Posting review screen'
 - This screen can be accessed by clicking on a specific restaurant pin on the Home screen tab or clicking on the restaurant name button on the Review detail screen
 
-### 6. My page
+### 6. MyPage screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/c0ebc3ce-58b3-4152-988c-110358951f7c" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/fa594f65-f88a-477c-a39f-9ccd1d294763" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/85ab44f8-4adc-4b3e-9dde-db98d78a4fb2" width="200" height="400"/>
@@ -86,7 +89,7 @@
 - View your information (number of reviews, number of followers/following)
 - Click on the review photo to go to the corresponding Review detail screen
 - Click on the trash can icon in the upper right corner of the corresponding review detail screen to delete the review
-- This screen can be accessed by clicking on the "My" tab, which is the rightmost item in the bottom navigation bar
+- This screen can be accessed by clicking on the "MyPage" tab, which is the rightmost item in the bottom navigation bar
 - Click on the Setting icon button in the upper right corner to go to the My information screen where you can view your information or logout button
 
 ### 7. Posting review screen
@@ -98,7 +101,7 @@
 - Click on the "리뷰 등록" button to register the review -> you will be taken back to the previous screen.
 - This screen can be accessed by clicking on the "리뷰 작성하러 가기" button on the restaurant detail screen
 
-### 8. fooriend page
+### 8. fooriend screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/e38fbeea-d4f5-4fb6-9b7d-2b7ed34f571e" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/39c2d0aa-cbbd-40b0-a755-c4cb7539ca4f" width="200" height="400"/>
 
@@ -106,15 +109,15 @@
 - View friend information (friend name, number of followers/following)
 - View a collection of friend reviews
 - If you click on the review photo, you will be taken to the corresponding review detail screen
-- If the user is following the friend, the "UnFollow" button will appear. If the user is not following the friend, the "Follow" button will appear
-- Clicking the "Follow/UnFollow" button will change the status to "Follow" or "UnFollow"
+- If the user is following the friend, the "Unfollow" button will appear. If the user is not following the friend, the "Follow" button will appear
+- Clicking the "Follow/Unfollow" button will change the status to "Follow" or "Unfollow"
 - This page can be be accessed by clicking on the friend name in the social search bar or by clicking on the review author profile in the restaurant detail screen.
 
-### 9. My information screen(‘/@:username/info’)
+### 9. My information screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2fe983a0-5909-49e2-86db-92a556973d40" width="200" height="400"/>
 
 
-- View my information (ID, nickname)
+- View my information (name, ID)
 - Click the "Logout" button to log out and go to the login screen.
 - This screen can be accessed by clicking on the settings icon in the My information screen
 
@@ -204,40 +207,4 @@ e. Security Testing
  
 ### Test coverage
 We are planning to configure github actions and jacoco/jest coverage to monitor the code coverages for frontent/backend development.
-
-## Acceptance Testing
-1. As an user looking for a nearby restaurant, I want to see a reliable restaurant, so the restaurant choice doesn't fail.
-
-- **Acceptance Criteria**
-    - Given I sign up the fooriend app,
-    - When I logged into the app,
-    - Then I should see pins representing my friends' reviewed restaurants.
-
-2. As a meticulous person, I want to check overall assessment from individuals about restaurant, so that I can ensure the quality.
-
-- **Acceptance Criteria**
-    - Given I am on a restaurant's page in the Fooriend,
-    - When I look at the review section,
-    - Then I should see a summarized view indicating the overall sentiment about the restaurant.
-
-3. As a food enthusiast, I want to share my opinions about restaurant, so that my friends can benefit from my experiences.
-
-- **Acceptance Criteria**
-    - Given that I have visited a restaurant, I decided to leave a post about my opinions in Fooriend,
-    - When other users 'follow' me and become my friends,
-    - Then my friends can check my opinions to see my recommendations.
-
-4. As a reviewer, I want to authenticate my reviews, so that they are seen as reliable and genuine by other users.
-
-- **Acceptance Criteria**
-    - Given I am writing a review for a restaurant in Fooriend,
-    - When I attach a photo of my receipt or other proof of my visit,
-    - Then my review should be posted with a verified badge indicating my authenticity.
-
-5. As a diner, I want to have a personal compilation of my restaurant reviews, so that I can easily recall and revisit my favorite dining moments.
-
-- **Acceptance Criteria**
-    - Given I am on Fooriend and have previously written multiple reviews,
-    - When I go to My Tab,
-    - Then I should see a list of all the restaurants I have reviewed, enabling me to reminisce and plan future visits.
 
