@@ -28,19 +28,22 @@
 # View
 
 ### 1. Sign up page(‘/signup’)
-<img width="130" alt="Screenshot 2023-11-05 at 5 31 24 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/90d1e102-5ba1-4abd-9757-696515c62df1">
+![Screenshot_20231207_173604_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2bef42bc-6578-477f-8e25-fd4acd355624)
+
 
 - Sign up
 - If the user inputs “nae”, “id”, “password”, ”password confirm” and clicks on “sign up” button, the user is registered and redirected to “Login page”.
 
 ### 2. Login page(‘/login’)
-<img width="125" alt="Screenshot 2023-11-05 at 5 31 51 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/e44be3c9-f09b-462a-8bda-5dcbc6aa5f29">
+![Screenshot_20231207_173549_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/07f723dc-59b2-47b1-a883-fc08bccc2743)
+
 
 - Log in (for the registered user only)
 - If the user inputs the valid ‘id’, ‘password’ and clicks on ‘login’ button, the user is redirected “Home” page.
 
 ### 3. Home page(‘/home’)
-<img width="232" alt="Screenshot 2023-11-05 at 5 32 45 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/3abd4d73-a547-4c2f-a3f5-2c568106bb03">
+![Screenshot_20231207_174036_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/11bb061f-aa24-45bf-9859-10940f402dcc)
+
 
 - 핀 누르면 팝업되는 식당 이름 클릭시 식당 디테일 페이지로 이동
 - 식당이 아닌 장소 클릭시 "리뷰를 작성할 수 없는 장소입니다." 토스트 출력
@@ -48,7 +51,8 @@
 - 이 페이지는 하단의 홈 탭을 누르면 접근됨
 
 ### 4. Search page
-<img width="227" alt="Screenshot 2023-11-05 at 5 33 25 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/2a12f9db-6a9c-4956-9c0d-2c1cbea356f4">
+![Screenshot_20231207_174138_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/273c0887-244d-4cd5-a820-f1c4587dc9e1)
+
 
 - 검색창에 아무것도 입력하지 않으면 리뷰 사진들이 랜덤하게 표시
 - 리뷰 사진을 클릭하면 해당 리뷰 페이지로 이동
@@ -57,7 +61,10 @@
 - 해당 아이디를 클릭하면 Fooriend의 mypage로 이동
 
 ### 5. Restaurant detail page
-<img width="231" alt="Screenshot 2023-11-05 at 5 33 48 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/9cb85c49-8477-4216-b2d7-c64d7e5cca2e">
+![Screenshot_20231207_174247_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/0d4bcf6b-5471-4926-972a-494948fcd5a3)
+![Screenshot_20231207_174325_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/542dbbf8-4d89-47a0-a4d1-236e5ca5f010)
+![Screenshot_20231207_174338_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/1c8a18b0-b174-4402-9825-2e8cf92fc0dc)
+
 
 - 식당 정보와 식당에 관한 긍/부정 리뷰 보기+리뷰남기기
 - "좋아요"/"싫어요" 탭 누르면 긍/부정에 해당하는 리뷰들만 보임
@@ -65,7 +72,8 @@
 - 이 페이지는 홈 탭에서 특정 레스토랑 핀을 누르거나 리뷰 페이지에서 식당이름 버튼을 누른 경우 접근됨
 
 ### 6. My page
-<img width="216" alt="Screenshot 2023-11-05 at 5 37 25 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/f720cd85-8f5e-48d2-9c55-23e0a87be260">
+![Screenshot_20231207_175518_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/c0ebc3ce-58b3-4152-988c-110358951f7c)
+
 
 - 나의 리뷰 모음 보기
 - 나의 정보 보기(리뷰수, 팔로워/잉 수)
@@ -75,7 +83,8 @@
 - 우측 상단에 환경설정 버튼을 누르면 자신의 정보를 보거나 로그아웃할 수 있는 My information page로 이동
 
 ### 7. Posting review page
-<img width="164" alt="Screenshot 2023-11-05 at 5 35 11 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/3f904d35-e6b6-4788-9f34-b34c40d97743">
+![Screenshot_20231207_175157_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/99947e33-b27c-4a27-b7f2-c49f50b37b8f)
+
 
 - 리뷰 남기기
 - 텍스트박스 누르면 리뷰 텍스트 작성
@@ -85,7 +94,9 @@
 - 이 페이지는 식당 디테일 페이지에서 "리뷰 작성하러 가기" 버튼을 누르면 접근됨 
 
 ### 8. fooriend page
-<img width="214" alt="Screenshot 2023-11-05 at 5 36 05 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/b4daa8f9-6e53-4355-a65e-17a600777488">
+![Screenshot_20231207_175222_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/e38fbeea-d4f5-4fb6-9b7d-2b7ed34f571e)
+![Screenshot_20231207_175500_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/39c2d0aa-cbbd-40b0-a755-c4cb7539ca4f)
+
 
 - 친구 정보(리뷰수, 팔로워/잉 수) 보기
 - 친구 리뷰 모음 보기
@@ -95,7 +106,8 @@
 - 이 페이지는 search 탭에서 친구 프로필을 누르거나 식당 디테일 페이지에서 리뷰작성자 프로필을 누른 경우 접근됨
 
 ### 9. My information page(‘/@:username/info’)
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/5c2750df-9797-4d3f-af4f-5d8b40fae398)
+![Screenshot_20231207_175234_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2fe983a0-5909-49e2-86db-92a556973d40)
+
 
 - 나의 정보 아이디, 닉네임 보기
 - ’logout’ 버튼 누르면 로그아웃되고 로그인 페이지로 이동
