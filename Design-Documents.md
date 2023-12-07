@@ -105,18 +105,18 @@
 
 - View friend information (friend name, number of followers/following)
 - View a collection of friend reviews
+- If you click on the review photo, you will be taken to the corresponding review detail screen
+- If the user is following the friend, the "UnFollow" button will appear. If the user is not following the friend, the "Follow" button will appear
+- Clicking the "Follow/UnFollow" button will change the status to "Follow" or "UnFollow"
+- This page can be be accessed by clicking on the friend name in the social search bar or by clicking on the review author profile in the restaurant detail screen.
 
-- 유저가 팔로우중인 친구라면 ‘팔로우중'버튼이, 팔로우중이지 않은 친구라면 ‘팔로우'버튼이 뜸.
-- 팔로우중/팔로우 버튼을 누르면 팔로우/팔로우중 버튼으로 상태 변경됨
-- 이 페이지는 search 탭에서 친구 프로필을 누르거나 식당 디테일 페이지에서 리뷰작성자 프로필을 누른 경우 접근됨
-
-### 9. My information page(‘/@:username/info’)
+### 9. My information screen(‘/@:username/info’)
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2fe983a0-5909-49e2-86db-92a556973d40" width="200" height="400"/>
 
 
-- 나의 정보 아이디, 닉네임 보기
-- ’logout’ 버튼 누르면 로그아웃되고 로그인 페이지로 이동
-- 이 페이지는 my 탭에 있는 설정 아이콘을 누른 경우 접근됨
+- View my information (ID, nickname)
+- Click the "Logout" button to log out and go to the login screen.
+- This screen can be accessed by clicking on the settings icon in the My information screen
 
 
 # Class Diagram
