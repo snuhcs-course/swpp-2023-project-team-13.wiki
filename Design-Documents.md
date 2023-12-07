@@ -27,87 +27,85 @@
 
 # View
 
-### 1. Sign up page(‘/signup’)
+### 1. Sign up screen 
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2bef42bc-6578-477f-8e25-fd4acd355624" width="200" height="400"/>
 
 - Sign up
 - If the user inputs “nae”, “id”, “password”, ”password confirm” and clicks on “sign up” button, the user is registered and redirected to “Login page”.
 
-### 2. Login page(‘/login’)
+### 2. Login screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/07f723dc-59b2-47b1-a883-fc08bccc2743" width="200" height="400"/>
 
 
 - Log in (for the registered user only)
 - If the user inputs the valid ‘id’, ‘password’ and clicks on ‘login’ button, the user is redirected “Home” page.
 
-### 3. Home page(‘/home’)
+### 3. Home screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/26f4bad1-5ff7-4162-87e4-5f6acc90b5a1" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/11bb061f-aa24-45bf-9859-10940f402dcc" width="200" height="400"/>
 
 
-- 핀 누르면 팝업되는 식당 이름 클릭시 식당 디테일 페이지로 이동
-- 식당이 아닌 장소 클릭시 "리뷰를 작성할 수 없는 장소입니다." 토스트 출력
-- 리뷰가 하나라도 있는 식당일 경우 핀 표시
-- 이 페이지는 하단의 홈 탭을 누르면 접근됨
+- When you click on the restaurant name that pops up when you click on the pin, you will be taken to the 'restaurant detail screen'
+- If you click on a place that is not a restaurant, a toast will be displayed that says "음식점에 대한 정보만 접근 가능합니다."
+- If a restaurant has at least one review, a pin will be displayed
+- This screen can be accessed by clicking on the 'Home' tab, which is the leftmost item in the bottom navigation bar
 
-### 4. Social page
+### 4. Social screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/273c0887-244d-4cd5-a820-f1c4587dc9e1" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/414861e7-c185-4fea-b126-cbb3bc599c3b" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/b4d96e2f-3e81-4b23-8d49-6c8e6b1df4b9" width="200" height="400"/>
 
-- 검색창에 아무것도 입력하지 않으면 리뷰 사진들이 랜덤하게 표시
-- 리뷰 사진을 클릭하면 해당 리뷰 페이지로 이동
-- fooriend의 아이디를 상단 바에 입력하여 검색
-- 입력한 word를 substring으로 가지는 아이디 리스트들을 화면에 표시
-- 해당 아이디를 클릭하면 Fooriend의 mypage로 이동
+- If you do not enter anything in the search bar, review photos will be displayed randomly
+- If you click on a review photo, you will be taken to the corresponding 'Review detail screen'
+- Enter the Fooriend's name in the top bar to search
+- A list of names with the word you entered as a substring will be displayed on the screen
+- If you click on the corresponding name, you will be taken to the 'Fooriend screen'
 
-### 5. Review detail page
+### 5. Review detail screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/f2b0f7c4-c676-401d-a5d8-6fbfeca3cf41" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/ecdf1698-3035-4e9b-b31d-a8dc3a05575e" width="200" height="400"/>
 
 
-### 5. Restaurant detail page
+### 6. Restaurant detail screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/0d4bcf6b-5471-4926-972a-494948fcd5a3" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/542dbbf8-4d89-47a0-a4d1-236e5ca5f010" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/1c8a18b0-b174-4402-9825-2e8cf92fc0dc" width="200" height="400"/>
 
 
-- 식당 정보와 식당에 관한 긍/부정 리뷰 보기+리뷰남기기
-- "좋아요"/"싫어요" 탭 누르면 긍/부정에 해당하는 리뷰들만 보임
-- "리뷰 작성하러 가기" 누르면 리뷰 작성 페이지로 이동
-- 이 페이지는 홈 탭에서 특정 레스토랑 핀을 누르거나 리뷰 페이지에서 식당이름 버튼을 누른 경우 접근됨
+- Restaurant name and reviews about the restaurant can be viewed
+- Clicking on the "좋아요" or "싫어요" tab will display only the reviews that correspond to the positive or negative
+- Clicking on "리뷰 작성하러 가기" will take you to the 'Posting review screen'
+- This screen can be accessed by clicking on a specific restaurant pin on the Home screen tab or clicking on the restaurant name button on the Review detail screen
 
 ### 6. My page
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/c0ebc3ce-58b3-4152-988c-110358951f7c" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/fa594f65-f88a-477c-a39f-9ccd1d294763" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/85ab44f8-4adc-4b3e-9dde-db98d78a4fb2" width="200" height="400"/>
 
-- 나의 리뷰 모음 보기
-- 나의 정보 보기(리뷰수, 팔로워/잉 수)
-- 리뷰 사진 누르면 해당 리뷰 페이지로 이동
-- 해당 리뷰 페이지에서 우측 상단의 휴지통 아이콘 클릭시 리뷰 삭제 가능
-- 이 페이지는 하단의 my 탭을 누르면 접근됨
-- 우측 상단에 환경설정 버튼을 누르면 자신의 정보를 보거나 로그아웃할 수 있는 My information page로 이동
+- View a collection of your reviews
+- View your information (number of reviews, number of followers/following)
+- Click on the review photo to go to the corresponding Review detail screen
+- Click on the trash can icon in the upper right corner of the corresponding review detail screen to delete the review
+- This screen can be accessed by clicking on the "My" tab, which is the rightmost item in the bottom navigation bar
+- Click on the Setting icon button in the upper right corner to go to the My information screen where you can view your information or logout button
 
-### 7. Posting review page
+### 7. Posting review screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/99947e33-b27c-4a27-b7f2-c49f50b37b8f" width="200" height="400"/>
 
-
-- 리뷰 남기기
-- 텍스트박스 누르면 리뷰 텍스트 작성
-- "사진등록"의 +버튼 누르면 리뷰 사진 업로드
-- "영수증을 등록하여 리뷰 인증"의 +버튼 누르면 영수증 사진 업로드
-- "리뷰 등록" 버튼 누르면 리뷰 등록됨 -> 이전 페이지로 이동
-- 이 페이지는 식당 디테일 페이지에서 "리뷰 작성하러 가기" 버튼을 누르면 접근됨 
+- Click on the text box and enter your review text
+- Click on "+" button in "사진 등록" and select the review photo you want to upload
+- Click on "+" button in "영수증을 등록하여 리뷰 인증" and select the receipt photo you want to upload
+- Click on the "리뷰 등록" button to register the review -> you will be taken back to the previous screen.
+- This screen can be accessed by clicking on the "리뷰 작성하러 가기" button on the restaurant detail screen
 
 ### 8. fooriend page
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/e38fbeea-d4f5-4fb6-9b7d-2b7ed34f571e" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/39c2d0aa-cbbd-40b0-a755-c4cb7539ca4f" width="200" height="400"/>
 
 
-- 친구 정보(리뷰수, 팔로워/잉 수) 보기
-- 친구 리뷰 모음 보기
-- 리뷰 사진 누르면 해당 리뷰 페이지로 이동
+- View friend information (friend name, number of followers/following)
+- View a collection of friend reviews
+
 - 유저가 팔로우중인 친구라면 ‘팔로우중'버튼이, 팔로우중이지 않은 친구라면 ‘팔로우'버튼이 뜸.
 - 팔로우중/팔로우 버튼을 누르면 팔로우/팔로우중 버튼으로 상태 변경됨
 - 이 페이지는 search 탭에서 친구 프로필을 누르거나 식당 디테일 페이지에서 리뷰작성자 프로필을 누른 경우 접근됨
