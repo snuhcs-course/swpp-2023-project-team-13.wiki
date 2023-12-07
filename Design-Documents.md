@@ -72,7 +72,8 @@
 
 ### 6. My page
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/c0ebc3ce-58b3-4152-988c-110358951f7c" width="200" height="400"/>
-
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/fa594f65-f88a-477c-a39f-9ccd1d294763" width="200" height="400"/>
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/85ab44f8-4adc-4b3e-9dde-db98d78a4fb2" width="200" height="400"/>
 
 - 나의 리뷰 모음 보기
 - 나의 정보 보기(리뷰수, 팔로워/잉 수)
