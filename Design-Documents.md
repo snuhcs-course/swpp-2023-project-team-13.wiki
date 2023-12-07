@@ -67,6 +67,7 @@
 ### 5. Review detail screen
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/f2b0f7c4-c676-401d-a5d8-6fbfeca3cf41" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/ecdf1698-3035-4e9b-b31d-a8dc3a05575e" width="200" height="400"/>
+
 - You can view reviews with photos and text
 - If you wrote a review, you can delete it by clicking the trash can icon in the upper right corner
 - You can go to the author's fooriend screen by clicking the author's profile icon
