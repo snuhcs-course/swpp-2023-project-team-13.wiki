@@ -42,6 +42,7 @@
 
 ### 3. Home page(‘/home’)
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/11bb061f-aa24-45bf-9859-10940f402dcc" width="200" height="400"/>
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/9551287e-2019-409c-a9e9-6f2ba361e884" width="200" height="400"/>
 
 
 - 핀 누르면 팝업되는 식당 이름 클릭시 식당 디테일 페이지로 이동
@@ -49,15 +50,21 @@
 - 리뷰가 하나라도 있는 식당일 경우 핀 표시
 - 이 페이지는 하단의 홈 탭을 누르면 접근됨
 
-### 4. Search page
+### 4. Social page
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/273c0887-244d-4cd5-a820-f1c4587dc9e1" width="200" height="400"/>
-
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/b4d96e2f-3e81-4b23-8d49-6c8e6b1df4b9" width="200" height="400"/>
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/414861e7-c185-4fea-b126-cbb3bc599c3b" width="200" height="400"/>
 
 - 검색창에 아무것도 입력하지 않으면 리뷰 사진들이 랜덤하게 표시
 - 리뷰 사진을 클릭하면 해당 리뷰 페이지로 이동
 - fooriend의 아이디를 상단 바에 입력하여 검색
 - 입력한 word를 substring으로 가지는 아이디 리스트들을 화면에 표시
 - 해당 아이디를 클릭하면 Fooriend의 mypage로 이동
+
+### 5. Review detail page
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/f2b0f7c4-c676-401d-a5d8-6fbfeca3cf41" width="200" height="400"/>
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/ecdf1698-3035-4e9b-b31d-a8dc3a05575e" width="200" height="400"/>
+
 
 ### 5. Restaurant detail page
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/0d4bcf6b-5471-4926-972a-494948fcd5a3" width="200" height="400"/>
