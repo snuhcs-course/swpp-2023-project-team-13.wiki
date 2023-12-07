@@ -28,8 +28,7 @@
 # View
 
 ### 1. Sign up page(‘/signup’)
-![Screenshot_20231207_173604_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2bef42bc-6578-477f-8e25-fd4acd355624)
-{: width="200"}
+![Screenshot_20231207_173604_Fooriend](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/2bef42bc-6578-477f-8e25-fd4acd355624){: width="200"}
 
 - Sign up
 - If the user inputs “nae”, “id”, “password”, ”password confirm” and clicks on “sign up” button, the user is registered and redirected to “Login page”.
