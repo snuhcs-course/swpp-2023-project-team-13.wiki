@@ -21,6 +21,9 @@
 - Update Frontend testing
 - Update typos and details
 
+#### Rev. 2023/12/07 ver 1.6
+- Update View spec
+- Move UAT to requirements doc
 
 # System Architecture
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
