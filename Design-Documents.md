@@ -41,8 +41,8 @@
 - If the user inputs the valid ‘id’, ‘password’ and clicks on ‘login’ button, the user is redirected “Home” page.
 
 ### 3. Home page(‘/home’)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/26f4bad1-5ff7-4162-87e4-5f6acc90b5a1" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/11bb061f-aa24-45bf-9859-10940f402dcc" width="200" height="400"/>
-<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/9551287e-2019-409c-a9e9-6f2ba361e884" width="200" height="400"/>
 
 
 - 핀 누르면 팝업되는 식당 이름 클릭시 식당 디테일 페이지로 이동
@@ -52,8 +52,8 @@
 
 ### 4. Social page
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/273c0887-244d-4cd5-a820-f1c4587dc9e1" width="200" height="400"/>
-<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/b4d96e2f-3e81-4b23-8d49-6c8e6b1df4b9" width="200" height="400"/>
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/414861e7-c185-4fea-b126-cbb3bc599c3b" width="200" height="400"/>
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/b4d96e2f-3e81-4b23-8d49-6c8e6b1df4b9" width="200" height="400"/>
 
 - 검색창에 아무것도 입력하지 않으면 리뷰 사진들이 랜덤하게 표시
 - 리뷰 사진을 클릭하면 해당 리뷰 페이지로 이동
