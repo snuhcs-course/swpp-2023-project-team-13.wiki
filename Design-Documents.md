@@ -122,7 +122,7 @@
 
 
 - View my information (name, ID)
-- Click the "Logout" button to log out and go to the login screen.
+- Click the "로그아웃" button to log out and go to the login screen.
 - This screen can be accessed by clicking on the settings icon in the My information screen
 
 
