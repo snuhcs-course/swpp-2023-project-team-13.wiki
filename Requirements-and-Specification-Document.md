@@ -15,6 +15,8 @@
 - Update page naming
 - Update feature change
 
+#### Rev. 2023/12/07 ver 1.5
+- To move UAT from design document
 
 ## Table Of Contents.
 
