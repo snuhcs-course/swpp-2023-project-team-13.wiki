@@ -17,6 +17,7 @@
 
 #### Rev. 2023/12/07 ver 1.5
 - To move UAT from design document
+-  Update User Interface Requirements
 
 ## Table Of Contents.
 
