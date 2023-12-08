@@ -183,7 +183,7 @@ General Customer
 
 # User Interface Requirements
 
-<img width="979" alt="UI_" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/ee483961-cbf2-4340-98a8-3994d2bb502c">
+![스크린샷 2023-12-08 183252](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/5dbe14ed-e949-401c-8aba-1d8bf175c95a)
 
 ## User Acceptance Testing
 1. As an user looking for a nearby restaurant, I want to see a reliable restaurant, so the restaurant choice doesn't fail.
