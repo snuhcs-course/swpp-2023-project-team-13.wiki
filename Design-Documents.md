@@ -179,6 +179,9 @@ e. Performance and Responsiveness Testing
  - Test the app's performance on different devices.
  - Identify any bottlenecks affecting performance.
  
+#### Test result
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/63386a76-c1cb-4005-9e2d-d69614d5d3e5)
+ - 62 UI Test success
  
 ### Backend
  The testing will cover API endpoints, data validation, authentication mechanisms, error handling, and integration with the database driven by backend services developed using Nextjs
