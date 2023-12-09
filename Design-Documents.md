@@ -150,9 +150,9 @@ Since we are adopting Test-Driven-Development(TDD) for this project, the objecti
  
 ### Frontend
 The testing will cover user interface components, navigation, state management, user interactions, and integration with backend APIs.
- 
-- Tools
+Due to the characteristics of Jetpack Compose, unit tests are not suitable, so they are replaced by UI tests
 
+- Tools
 Jetpack Compose UI Testing tool, JUnit and Android Emulator / Samsung Galaxy S22, S23 Ultra devices will be used.
  
 - Test case
@@ -172,12 +172,9 @@ c. State Management Testing
  - Test restoration of state after configuration changes.
  
 d. Integration Testing
- - Mock backend API responses and test UI components' behavior based on different responses.
+ - backend API responses and test UI components' behavior based on different responses.
  - Validate the integration between frontend and backend, ensuring proper data binding and error handling.
  
-e. Performance and Responsiveness Testing
- - Test the app's performance on different devices.
- - Identify any bottlenecks affecting performance.
  
 #### Test result
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/63386a76-c1cb-4005-9e2d-d69614d5d3e5)
