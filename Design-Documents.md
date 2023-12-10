@@ -218,7 +218,7 @@ e. Security Testing
  - Ensure sensitive data is not exposed in API responses.
  
 ### Test coverage
-We are planning to configure github actions and jacoco/jest coverage to monitor the code coverages for frontent/backend development.
+We are planning to configure github actions and jest coverage to monitor the code coverages for backend development. Due to the characteristics of Jetpack Compose, unit tests are not suitable, so they are replaced by 62 UI tests in the integration test phase 
 
 ### Test Result
 <img width="754" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/5a10b319-119f-40a7-ae00-af9a974cf23d">
