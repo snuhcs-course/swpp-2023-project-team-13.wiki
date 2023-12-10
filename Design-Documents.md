@@ -29,9 +29,10 @@
 - Update Model diagram and Android class diagram
 - Update Api documentation
 - Update backend test
+- updated system architecture
 
 # System Architecture
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
+<img width="1008" alt="KakaoTalk_Photo_2023-12-10-22-28-50" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/8a5a2980-0527-4787-baf5-eb1b08851ab1">
 
 # View
 
