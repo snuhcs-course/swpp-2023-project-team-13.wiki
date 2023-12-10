@@ -147,7 +147,7 @@ General Customer
 | Actor | Who wants to write a review. |
 | Precondition | - |
 | Trigger | The user clicks on “리뷰등록” button. |
-| Scenario | 1. The user can add photos of the food.<br>2. The user can enter the review text with a maximum of 140 characters.<br>3. If a user adds a photo of a receipt, he/she can receive a “Verified Review” badge.<br>4. The user can register a review by clicking the “리뷰등록" button.<br>5. When the user clicks the “x” button on the top-right, the content disappears and the user is redirected to the previous page. |
+| Scenario | 1. The user can add photos of the food.<br>2. The user can enter the review text with a maximum of 200 characters.<br>3. If a user adds a photo of a receipt, he/she can receive a “Verified Review” badge.<br>4. The user can register a review by clicking the “리뷰등록" button. |
 | Extensions (error scenarios) | 4a. The user clicks on “리뷰등록" button without entering the review text.<br>4a.1. System shows a “enter text” message to the user. |
 | Acceptance Test | When the user fill the text field and click “리뷰등록" button, the review is registered. |
 
@@ -158,7 +158,7 @@ General Customer
 | Actor | Who wants to see reviews of a fooriend. |
 | Precondition | The user has searched a fooriend by his/her id. |
 | Trigger | The user clicks the profile of a fooriend. |
-| Scenario | 1. The profile photo and short information(total number of reviews that the fooriend made, total number of followers) about a fooriend and a “follow” button are displayed at the top.<br>2. The representative photos of the review made by the fooriend are arranged in the order of recent uploads in a checkerboard pattern.<br>3. If the user is following the fooriend, the user can see "follow" button and if not, the user can see "following" button.<br>4. When the user clicks “follow/following” button, the fooriend is added/deleted to the fooriend list of the user.<br>5. When the user clicks a photo, the user is redirected to “Review page” of that review. |
+| Scenario | 1. The profile photo and short information(total number of follower/following) about a fooriend and a “follow” button are displayed at the top.<br>2. The representative photos of the review made by the fooriend are arranged in the order of recent uploads in a checkerboard pattern.<br>3. If the user is following the fooriend, the user can see "follow" button and if not, the user can see "following" button.<br>4. When the user clicks “follow/following” button, the fooriend is added/deleted to the fooriend list of the user.<br>5. When the user clicks a photo, the user is redirected to “Review page” of that review. |
 | Extensions (error scenarios) | None |
 | Acceptance Test | 1. The user should see representative photos of reviews made by the fooriend. |
 
@@ -169,7 +169,7 @@ General Customer
 | Actor | Who wants to see one’s reviews |
 | Precondition | The user is logged in. |
 | Trigger | The user clicks on "My" tab on the bottom. |
-| Scenario | 1. The profile photo and short information(total number of reviews that the user made, total number of followers) about the user is displayed at the top.<br>2. The representative photos of the reviews made by the user are arranged in the order of recent uploads in a checkerboard pattern.<br>3. When the user clicks a photo, the user is redirected to “Review page” of that review. |
+| Scenario | 1. The profile photo and short information(total number of follower/following) about the user is displayed at the top.<br>2. The representative photos of the reviews made by the user are arranged in the order of recent uploads in a checkerboard pattern.<br>3. When the user clicks a photo, the user is redirected to “Review page” of that review. |
 | Extensions (error scenarios) | 1a. The login token has expired<br>1a.1 Redirect the user to the login page |
 | Acceptance Test | 1. The user should see photos of all reviews made by oneself. |
 
