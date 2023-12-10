@@ -96,8 +96,9 @@
 <img src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/44695614/85ab44f8-4adc-4b3e-9dde-db98d78a4fb2" width="200" height="400"/>
 
 - View a collection of your reviews
-- View your information (number of followers/following)
+- View your information (number of reviews, number of followers/following)
 - Click on the review photo to go to the corresponding Review detail screen
+- Click on the trash can icon in the upper right corner of the corresponding review detail screen to delete the review
 - This screen can be accessed by clicking on the "MyPage" tab, which is the rightmost item in the bottom navigation bar
 - Click on the Setting icon button in the upper right corner to go to the My information screen where you can view your information or logout button
 
@@ -153,8 +154,6 @@
 
 # Testing Plan
 Testing
- 
-Since we are adopting Test-Driven-Development(TDD) for this project, the objective of the testing is to ensure the functionality, usability, responsiveness, and reliability of our code.
  
 ### Frontend
 The testing will cover user interface components, navigation, state management, user interactions, and integration with backend APIs.
