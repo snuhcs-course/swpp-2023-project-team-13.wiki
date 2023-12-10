@@ -25,6 +25,11 @@
 - Update View spec
 - Move UAT to requirements doc
 
+#### Rev. 2023/12/10 ver 1.7
+- Update Model diagram and Android class diagram
+- Update Api documentation
+- Update backend test
+
 # System Architecture
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/d2641010-9bec-471b-8e04-2a0d2d987763)
 
@@ -128,19 +133,22 @@
 
 # Class Diagram
 ## Android
-![swpp team 13-Page-2 drawio](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/bf972234-7fb1-44f6-950e-5b427726e5cd)
+![Untitled (1)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/780de46b-ab69-432e-b7b6-e70d31d71656)
+
 
 ## Backend(Nestjs)
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/30540215/530da056-d5a3-4d4a-8499-f1779a2552f7)
 
 
 # Model 
-![swpp (4)](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/57167049-632d-417f-a7c3-722d9b60d464)
-
+![postgres@fooriend ci28qp37yhi6 ap-northeast-2 rds amazonaws](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/f335701e-809b-4f1c-aeab-387dd0c100ea)
 
 
 # API spec
-![api final](https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/91879211/115ce786-e339-4758-9e03-2c82e8fd0a75)
+[API Documentation](http://ec2-13-125-245-104.ap-northeast-2.compute.amazonaws.com/swagger)
+<img width="1311" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/e8f5fb50-51c6-48f8-90fa-dc30c4f4541a">
+<img width="1311" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/1f54c5ea-8846-4d7b-b367-becbb9c70be7">
+
 
 
 # Testing Plan
@@ -196,14 +204,14 @@ a. API Endpoint Testing
 b. Authentication and Authorization Testing
  - Test our token-based authentication mechanism.
  - Test unauthorized access attempts and ensure proper error responses.
+
+c. Business Logic Testing
+ - Test whether busniess logic works as exepected
+ - Use unit test and e2e test.
  
-c. Data Validation Testing
+d. Data Validation Testing
  - Validate input data formats.
  - Test handling of missing or invalid input data.
- 
-d. Error Handling and Logging
- - Test error responses for various scenarios.
- - Check if errors are logged correctly for debugging purposes.
  
 e. Security Testing
  - Test for common security vulnerabilities.
@@ -211,4 +219,9 @@ e. Security Testing
  
 ### Test coverage
 We are planning to configure github actions and jacoco/jest coverage to monitor the code coverages for frontent/backend development.
+
+### Test Result
+<img width="754" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/5a10b319-119f-40a7-ae00-af9a974cf23d">
+<img width="287" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-13/assets/58476210/3cc4a2c9-79c1-4e3f-9c03-b6c1de369ac8">
+
 
