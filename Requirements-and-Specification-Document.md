@@ -60,8 +60,8 @@ General Customer
 | Precondition | The user is not registered |
 | Trigger | The user clicks on “Sign up” button |
 | Scenario | 1. The user fills up 'name', ‘ID’, ‘password’, ‘password confirm’ fields and clicks on “Sign up” button<br> |
-| Exceptions | 1a. ID already exists<br>1a.1. show “account already exist” & deny create a new account<br>1b. Password and password confirm fields do not match <br>1b.1 show “password and password confirm do not match” & deny create a new account<br>2a. Phone number field is not written in the right format<br>2a.1. show “The mobile phone number form is not correct & deny create a new account<br>1c. & 2b. The user clicks on “next” or “Sign up” button without filling all the fields<br>1c.1 & 2b.1 show “Fill in the required items” & deny create a new account<br> |
-| Acceptance Test | When the user fills all the fields correctly and clicks on “Sign up” button, a toast message “sign up success” is displayed and the user is redirected to “Login page” |
+| Exceptions | 1a. ID already exists<br>1a.1. show “account already exist” & deny create a new account<br>1b. Password and password confirm fields do not match <br>1b.1 show “password and password confirm do not match” & deny create a new account<br>1c. & 2b. The user clicks on “Sign up” button without filling all the fields<br>1c.1 & 2b.1 show “Fill in the required items” & deny create a new account<br> |
+| Acceptance Test | When the user fills all the fields correctly and clicks on “Sign up” button, the user is redirected to “Login page” |
 
 ### Login page
 
@@ -72,7 +72,7 @@ General Customer
 | Precondition | The user is registered |
 | Trigger | The user enters ID, password and clicks on “Login” button |
 | Scenario | 1. The user fills in ID and password fields<br>2. The user clicks on “Login” button |
-| Extensions(error scenarios) | 1a. The user enters an unregistered ID<br>1a.1. Show “Account is not registered”<br>1b. Password input does not match with the registered password of the input ID <br>1b.1. Show “Please check your account or password”<br>2a. The user enters invalid password repeatedly<br>2a.1. Show “Try again in a moment” and stop login option for 1 minute |
+| Extensions(error scenarios) | 1a. The user enters an unregistered ID<br>1a.1. Show “Account is not registered”<br>1b. Password input does not match with the registered password of the input ID <br> |
 | Acceptance Test | When the user enters the correct ID, password and clicks on “Login” button, a toast message “login success” is displayed and the user is redirected to “Home page” |
 
 ### Home page
